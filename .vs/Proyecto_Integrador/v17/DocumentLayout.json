@@ -3,8 +3,63 @@
   "WorkspaceRootPath": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D778F8DC-B674-42A6-9471-B00814CE26A5}|BLL\\BLL.csproj|c:\\users\\tomas\\source\\repos\\proyecto-integrador\\bll\\dv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D778F8DC-B674-42A6-9471-B00814CE26A5}|BLL\\BLL.csproj|solutionrelative:bll\\dv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|DAL||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6C11C23-06ED-47AC-8724-ABFF4EADCFD6}|BE\\BE.csproj|c:\\users\\tomas\\source\\repos\\proyecto-integrador\\be\\xsltfile1.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A6C11C23-06ED-47AC-8724-ABFF4EADCFD6}|BE\\BE.csproj|solutionrelative:be\\xsltfile1.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DBAECF7-C060-45EF-9E95-420BE2CE9320}|Proyecto_Integrador\\GUI.csproj|c:\\users\\tomas\\source\\repos\\proyecto-integrador\\proyecto_integrador\\bitacoraeventos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4DBAECF7-C060-45EF-9E95-420BE2CE9320}|Proyecto_Integrador\\GUI.csproj|solutionrelative:proyecto_integrador\\bitacoraeventos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DBAECF7-C060-45EF-9E95-420BE2CE9320}|Proyecto_Integrador\\GUI.csproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\proyecto_integrador\\bitacoraeventos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DBAECF7-C060-45EF-9E95-420BE2CE9320}|Proyecto_Integrador\\GUI.csproj|solutionrelative:proyecto_integrador\\bitacoraeventos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DBAECF7-C060-45EF-9E95-420BE2CE9320}|Proyecto_Integrador\\GUI.csproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\proyecto_integrador\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DBAECF7-C060-45EF-9E95-420BE2CE9320}|Proyecto_Integrador\\GUI.csproj|solutionrelative:proyecto_integrador\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D778F8DC-B674-42A6-9471-B00814CE26A5}|BLL\\BLL.csproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\bll\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D778F8DC-B674-42A6-9471-B00814CE26A5}|BLL\\BLL.csproj|solutionrelative:bll\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6C11C23-06ED-47AC-8724-ABFF4EADCFD6}|BE\\BE.csproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\be\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6C11C23-06ED-47AC-8724-ABFF4EADCFD6}|BE\\BE.csproj|solutionrelative:be\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5712F660-1EAB-4191-8E26-83B179FA0E27}|DAL\\DAL.csproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\dal\\mpusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5712F660-1EAB-4191-8E26-83B179FA0E27}|DAL\\DAL.csproj|solutionrelative:dal\\mpusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5712F660-1EAB-4191-8E26-83B179FA0E27}|DAL\\DAL.csproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\dal\\queries\\bitacoracambiosquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5712F660-1EAB-4191-8E26-83B179FA0E27}|DAL\\DAL.csproj|solutionrelative:dal\\queries\\bitacoracambiosquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6C11C23-06ED-47AC-8724-ABFF4EADCFD6}|BE\\BE.csproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\be\\familia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6C11C23-06ED-47AC-8724-ABFF4EADCFD6}|BE\\BE.csproj|solutionrelative:be\\familia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6C11C23-06ED-47AC-8724-ABFF4EADCFD6}|BE\\BE.csproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\be\\patente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6C11C23-06ED-47AC-8724-ABFF4EADCFD6}|BE\\BE.csproj|solutionrelative:be\\patente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6C11C23-06ED-47AC-8724-ABFF4EADCFD6}|BE\\BE.csproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\be\\perfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6C11C23-06ED-47AC-8724-ABFF4EADCFD6}|BE\\BE.csproj|solutionrelative:be\\perfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D778F8DC-B674-42A6-9471-B00814CE26A5}|BLL\\BLL.csproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\bll\\perfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D778F8DC-B674-42A6-9471-B00814CE26A5}|BLL\\BLL.csproj|solutionrelative:bll\\perfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DBAECF7-C060-45EF-9E95-420BE2CE9320}|Proyecto_Integrador\\GUI.csproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\proyecto_integrador\\formgenerarcarrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DBAECF7-C060-45EF-9E95-420BE2CE9320}|Proyecto_Integrador\\GUI.csproj|solutionrelative:proyecto_integrador\\formgenerarcarrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DBAECF7-C060-45EF-9E95-420BE2CE9320}|Proyecto_Integrador\\GUI.csproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\proyecto_integrador\\formgenerarcarrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4DBAECF7-C060-45EF-9E95-420BE2CE9320}|Proyecto_Integrador\\GUI.csproj|solutionrelative:proyecto_integrador\\formgenerarcarrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{464DC20D-E271-4F7E-B9CF-5936BF793B8F}|SetupProject\\SetupProject.aiproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\SetupProject\\SetupProject.aip||{AE40A4D1-A614-4A08-B9E2-B74E011783ED}",
@@ -13,10 +68,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5712F660-1EAB-4191-8E26-83B179FA0E27}|DAL\\DAL.csproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\dal\\mpordencompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5712F660-1EAB-4191-8E26-83B179FA0E27}|DAL\\DAL.csproj|solutionrelative:dal\\mpordencompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D778F8DC-B674-42A6-9471-B00814CE26A5}|BLL\\BLL.csproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\bll\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D778F8DC-B674-42A6-9471-B00814CE26A5}|BLL\\BLL.csproj|solutionrelative:bll\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D778F8DC-B674-42A6-9471-B00814CE26A5}|BLL\\BLL.csproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\bll\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -45,6 +96,9 @@
     {
       "AbsoluteMoniker": "D:0:0:{D778F8DC-B674-42A6-9471-B00814CE26A5}|BLL\\BLL.csproj|C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\bll\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D778F8DC-B674-42A6-9471-B00814CE26A5}|BLL\\BLL.csproj|solutionrelative:bll\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5712F660-1EAB-4191-8E26-83B179FA0E27}|DAL\\DAL.csproj|c:\\users\\tomas\\source\\repos\\proyecto-integrador\\dal\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,44 +108,195 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 14,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "DV.cs",
-              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BLL\\DV.cs",
-              "RelativeDocumentMoniker": "BLL\\DV.cs",
-              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BLL\\DV.cs",
-              "RelativeToolTip": "BLL\\DV.cs",
-              "ViewState": "AQIAABoAAAAAAAAAAAAwwBEAAACOAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-14T19:01:21.017Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "XSLTFile1.xslt",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BE\\XSLTFile1.xslt",
+              "RelativeDocumentMoniker": "BE\\XSLTFile1.xslt",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BE\\XSLTFile1.xslt",
+              "RelativeToolTip": "BE\\XSLTFile1.xslt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
+              "WhenOpened": "2026-11-03T11:50:35.054Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
+              "Title": "BitacoraEventos.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\Proyecto_Integrador\\BitacoraEventos.cs",
+              "RelativeDocumentMoniker": "Proyecto_Integrador\\BitacoraEventos.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\Proyecto_Integrador\\BitacoraEventos.cs",
+              "RelativeToolTip": "Proyecto_Integrador\\BitacoraEventos.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAEwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T21:44:58.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BitacoraEventos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\Proyecto_Integrador\\BitacoraEventos.cs",
+              "RelativeDocumentMoniker": "Proyecto_Integrador\\BitacoraEventos.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\Proyecto_Integrador\\BitacoraEventos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Proyecto_Integrador\\BitacoraEventos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T21:44:55.84Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MpUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\DAL\\MpUsuario.cs",
+              "RelativeDocumentMoniker": "DAL\\MpUsuario.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\DAL\\MpUsuario.cs",
+              "RelativeToolTip": "DAL\\MpUsuario.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAowDwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T20:19:38.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BitacoraCambiosQuery.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\DAL\\queries\\BitacoraCambiosQuery.cs",
+              "RelativeDocumentMoniker": "DAL\\queries\\BitacoraCambiosQuery.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\DAL\\queries\\BitacoraCambiosQuery.cs",
+              "RelativeToolTip": "DAL\\queries\\BitacoraCambiosQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T18:41:26.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Familia.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BE\\Familia.cs",
+              "RelativeDocumentMoniker": "BE\\Familia.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BE\\Familia.cs",
+              "RelativeToolTip": "BE\\Familia.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAADwvysAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T18:30:04.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Patente.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BE\\Patente.cs",
+              "RelativeDocumentMoniker": "BE\\Patente.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BE\\Patente.cs",
+              "RelativeToolTip": "BE\\Patente.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T18:29:52.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Perfil.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BE\\Perfil.cs",
+              "RelativeDocumentMoniker": "BE\\Perfil.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BE\\Perfil.cs",
+              "RelativeToolTip": "BE\\Perfil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T18:26:24.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Perfil.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BLL\\Perfil.cs",
+              "RelativeDocumentMoniker": "BLL\\Perfil.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BLL\\Perfil.cs",
+              "RelativeToolTip": "BLL\\Perfil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T18:25:40.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\Proyecto_Integrador\\Login.cs",
+              "RelativeDocumentMoniker": "Proyecto_Integrador\\Login.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\Proyecto_Integrador\\Login.cs",
+              "RelativeToolTip": "Proyecto_Integrador\\Login.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAowE4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T18:25:20.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BE\\Usuario.cs",
+              "RelativeDocumentMoniker": "BE\\Usuario.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BE\\Usuario.cs",
+              "RelativeToolTip": "BE\\Usuario.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwBoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T18:24:11.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormGenerarCarrito.cs",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\Proyecto_Integrador\\FormGenerarCarrito.cs",
+              "RelativeDocumentMoniker": "Proyecto_Integrador\\FormGenerarCarrito.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\Proyecto_Integrador\\FormGenerarCarrito.cs",
+              "RelativeToolTip": "Proyecto_Integrador\\FormGenerarCarrito.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T01:57:26.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormGenerarCarrito.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\Proyecto_Integrador\\FormGenerarCarrito.cs",
+              "RelativeDocumentMoniker": "Proyecto_Integrador\\FormGenerarCarrito.cs",
+              "ToolTip": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\Proyecto_Integrador\\FormGenerarCarrito.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Proyecto_Integrador\\FormGenerarCarrito.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T01:57:25.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DAL",
+              "DocumentMoniker": "C:\\Users\\tomas\\Source\\Repos\\Proyecto-Integrador\\DAL\\DAL.csproj",
+              "RelativeDocumentMoniker": "DAL\\DAL.csproj",
+              "ToolTip": "C:\\Users\\tomas\\Source\\Repos\\Proyecto-Integrador\\DAL\\DAL.csproj",
+              "RelativeToolTip": "DAL\\DAL.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-21T01:56:45.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "SetupProject.aip",
               "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\SetupProject\\SetupProject.aip",
               "RelativeDocumentMoniker": "SetupProject\\SetupProject.aip",
               "ToolTip": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\SetupProject\\SetupProject.aip",
               "RelativeToolTip": "SetupProject\\SetupProject.aip",
-              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHISURBVDhPhVNLKERRGD5zETU1NlaEmCI7r0QSSRQrC7JRYiElyWqwsZKITIkNsmCBQuxsKNmNd1aSR2bkWV4hcX3fuefmuHl89c33/XPO/5//PK5LAE89STGQA3AdXFXccvuO3qG/wzRNu0A1ZJpewz24Bq7evnsmas66btZHKk05osFQWqZUhwesAHu7r2sLoPv5TfNVHNBhFyhRquMcXAQDuy/eHGgaOIMio2AYvISB9lOgCVb4hbn7wvrSk4Gr9svGToT6yg1gn2WtDkotKzELTtJ4wp44Ftp4TvVBvfxPQyu6yKbhpDwaYAcrrnFV\u002BNkSd2BmObGtMtL1NmwNfwMPv4XGKD/tW1l4KKj6EEY/4vjEiItNaCboBoOvZsQcdAJ0opg/LrRiXw2vzWOIj6HxuJ6p2PDrXMSHeAtLmJMBz8LfgGt1cQsvViivTaCT5rpgRwwSB5ksR4SIU6pD5rHAHo0DfqyaRQPldvz0Dsg8FuAenUgGA0jmKhsqdkLmscAQGGLwAyKVOsH5zBMGDuIRym/BPov/wHnVKk92wNPkV1gEHjP\u002BAxwvUvMl5NdoA3uOgvCp8ummg9HgHbgN8pWOIVnrVIhPzkGPxMISqlgAAAAASUVORK5CYII=",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd\u002BUAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAanSURBVEhLlZZbjJ5VFYafd3///P\u002Bcei7T6UynpczQQluQplVLwUiBgiKHRCEYRU28QIkaY2K84cI0aoIxUbkxQcXEqIRDoghKYpCYggKNpdgW2trpYabTdto5n//T9\u002B3Xi5nB9qcl4bn91rfevfba691bAPHxrsLkdK45p/K3wY8YTgAnjLoV3B2UHHNUX\u002BNVx/p5gChhPgwxLgUeR3pIAH7sqkXlXLYypuHrtr8KDFgMgM4B50HnJA/KHlLwhEkmMzyZlMPoaLp4\u002BCjNlR27dqe1Ou9hN2N/CbhJADM/6OyIuXi94CHDg8iZTGYUkTNBBpSASaAH66QVT2QxvFOOhbdOVZvGt\u002B7aWwRdunJbQBN2QQDlxzo3pqQ7QXeDbquNB7DJgEqQR6IZBQ2PuWnP36a3v/ji6LZlg9mS1qjYncg9aX3W/\u002BbPHizW5gAIACWqi2ytAy2vDXgPERCFCCuA9eDtlZj/WG916dVF1d\u002BpwCOJdFeM4bq6Un75p771UgGs2jQBICEsALqMLy8IZcyY4ISkQxInx7Lm0slyR1vJ\u002BXZDh\u002BFOAl\u002BJ9hcn0sr2bd95tr5WNPH319Rned1gdJ\u002BgBZS/MGCeaPWXnT82nC3pH8oWDhoNHq6snXp1\u002BobGogvrBZ2gFsxKiUUyaSj53FWfOFrp3fNMaT5PKDYkLc50hfASWw0Xy/yfmVh/8ECx87k/jO488qvRe87\u002BeeLm3f\u002BY2txbdOEaQesFoc22NhnfSpLcWy362gu\u002BEVBcS2CFTYNEYojGw4ZeQw940BCrzo11V1f3/KfcNbivtL7016mb6g\u002BVr1yeOnTYXjyfUFJOYolgncWtiE03P/KXJbM9hWBzDbgNlAAIpza9wNvB3mt0ApwmRApUqAtpMXNIJmLjlhkXthhaBY0XVgFgaYWkmwh8JE2rq6bS2AiQPHr7ogeErgR1IsqZk8HjlVWH9hQ39Owvd1YqMe/ldeNZINKWH26/On96zar8UMNI2jwwEZtycliLVFcrqNkDWScYCkETCtnQqX8/MxwqLrRWnGvOUNEwUHGu983ShlM/H36g/5fD94y\u002BVrz\u002BfCnWdRdUWbE8jH1ua8ORbXc3vb70o01HjgoOAzOeNYbLoNURb7NpAQhPT\u002B7o3j29\u002BV89aevvxmPzn1Ll/nkuXT6ZEAvNufLwymSoVEfailiCqJMpNag80JX0HcHsA\u002B\u002BROV0rM49hWTCdRBYAhKdGdzb\u002BZvyu7Mmxu84/N75j5KXJG8vHK\u002B3LJLUlOEiescOYrUHhM8Cpgqq9n6w/2JuR/Ndmj6GvVmgewUJL7QqhCSDp2Pr5X5edv26ounjzyerKTYfLHdeOpIs3pITWlFB2TM5d29i7pymUexLF0wraj31IFY7/vnRn0RnFIK5EXF8rxmyFieyIs7/37X32YLC0OnOytkyhazI2dY1lC7rK5FaDVmdONnVX21ueH7tl4HBp9duGl3H2RhI4MtU8PR1mylXLk8blWqF5ZAdLwZYAAnaKyGYXQ06iIEgwC7A2T8amTa9Mb17005H7zzYVvft0Q/6td44vO9H63fMzsbFQl\u002BBFgvpaoXksZUAaEkVmB1/ngXHbnt3y2ZXMmXU\u002BWmuKrtt5Nm297pbBnyz\u002Bcs\u002BPwtd4gtu/\u002BcelSrONlu5AurpWaB7BNGbQWSgBBEGfzQgQa4NncTtwh2B7JL8uTNW11am/pSI6CdoKfNr2utq/5rE9gXQmyjPMbel\u002B8Cmky93YBWCpzW0x\u002BnvK6YeJqj\u002BOGY8CnwW1Cb3PaeYRnMfx3Zw9ChAk7xU6hl281ADPeqOaJDYiPmP7fsODmHtAWzU7n\u002B\u002B/YUwEVw19Qm9nkWGAEFO9KnFQaEQfcNrmkUgECZrr9WUwrmJNBHE0pJU3yMIAQKirjJ\u002BJZIftuBs4PlulL/02gVnJDxazTUQ6C36NyP6mhgVn2ycrMwBJ7/7ns46Pd5cTuz8qtGA2IGnOfD88xhKpzD6J3wbHfa/84t7BQ4c2zY0FctP4xHhIOUqMLwueAt4BT16qp5fHBs8YerBfIIQXo6sH8o4DF77mLtqa7d94vi0xXZnjFwS3YK6waBRKDEE4vDen2DaeG6dMojLntwcknlKS7A3LFvbt3rXjotN/keCWh19obM6FhZW0tC7JhfVEbTTusrQGWCaz2CIvI4sKMIkZBfdJnMR6N8BhK\u002BuO5dzg60/eN4Uufqteqvna8vATucZkYWuMuRtRssVos\u002BTVWCuRG4yCTBF5yOaMpAN23Geqb64aDkef2/Buyq5dlzSS/wGadXAXBtGPFgAAAABJRU5ErkJggg==",
               "WhenOpened": "2024-11-18T22:52:13.849Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 16,
               "Title": "MpOrdenCompra.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\DAL\\MpOrdenCompra.cs",
               "RelativeDocumentMoniker": "DAL\\MpOrdenCompra.cs",
@@ -103,19 +308,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Usuario.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BLL\\Usuario.cs",
               "RelativeDocumentMoniker": "BLL\\Usuario.cs",
               "ToolTip": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BLL\\Usuario.cs",
               "RelativeToolTip": "BLL\\Usuario.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAtwEcAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAQwGEAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-11-14T18:52:41.222Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 17,
               "Title": "Proveedor.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BLL\\Proveedor.cs",
               "RelativeDocumentMoniker": "BLL\\Proveedor.cs",
@@ -127,7 +332,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 18,
               "Title": "Producto.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BLL\\Producto.cs",
               "RelativeDocumentMoniker": "BLL\\Producto.cs",
@@ -139,7 +344,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 19,
               "Title": "PedidoCotizacion.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BLL\\PedidoCotizacion.cs",
               "RelativeDocumentMoniker": "BLL\\PedidoCotizacion.cs",
@@ -151,7 +356,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 20,
               "Title": "OrdenCompra.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BLL\\OrdenCompra.cs",
               "RelativeDocumentMoniker": "BLL\\OrdenCompra.cs",
@@ -163,7 +368,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 21,
               "Title": "Factura.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BLL\\Factura.cs",
               "RelativeDocumentMoniker": "BLL\\Factura.cs",
@@ -175,7 +380,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 23,
               "Title": "Cliente.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BLL\\Cliente.cs",
               "RelativeDocumentMoniker": "BLL\\Cliente.cs",
@@ -187,7 +392,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 22,
               "Title": "Carrito.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\source\\repos\\Proyecto-Integrador\\BLL\\Carrito.cs",
               "RelativeDocumentMoniker": "BLL\\Carrito.cs",
